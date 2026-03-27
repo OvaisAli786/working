@@ -1,0 +1,1656 @@
+
+[2026-02-05T10:44:53.338Z]
+User ID: alice@upi
+Transaction ID: TXN-1770288293238
+Risk Level: SAFE
+Probability: 0.25
+Allowed: true
+---------------------------------------
+
+[2026-02-05T11:04:29.856Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1770289469762
+Risk Level: SAFE
+Probability: 0.25
+Allowed: true
+---------------------------------------
+
+[2026-02-05T11:08:38.715Z]
+User ID: alice@upi
+Transaction ID: TXN-1770289718696
+Risk Level: SAFE
+Probability: 0.25
+Allowed: true
+---------------------------------------
+
+[2026-03-14T00:46:24.294Z]
+User ID: test@upi
+Transaction ID: TXN-1773449184036
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-14T01:33:32.159Z]
+User ID: new_user123@upi
+Transaction ID: TXN-1773452012067
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-14T01:34:49.195Z]
+User ID: new_user123@upi
+Transaction ID: TXN-1773452089162
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-14T01:40:39.365Z]
+User ID: alice@upi
+Transaction ID: TXN-1773452439290
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-14T01:40:39.758Z]
+User ID: alice@upi
+Transaction ID: TXN-1773452439692
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-14T01:40:47.451Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1773452447377
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-14T01:41:52.152Z]
+User ID: user123@upi
+Transaction ID: TXN-1773452512042
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-14T01:49:00.198Z]
+User ID: new_user123@upi
+Transaction ID: TXN-1773452940161
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-14T01:50:02.914Z]
+User ID: user1@upi
+Transaction ID: TXN-1773453002861
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-14T01:50:39.506Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1773453039476
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-14T01:51:23.555Z]
+User ID: john.doe@upiuser1@upi
+Transaction ID: TXN-1773453083525
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-14T01:52:08.182Z]
+User ID: suspicious.user@upi
+Transaction ID: TXN-1773453128150
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-14T01:55:59.532Z]
+User ID: new_user123@upi
+Transaction ID: TXN-1773453359490
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-14T01:58:55.850Z]
+User ID: new_user123@upiexisting_user@upi
+Transaction ID: TXN-1773453535815
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:03:27.660Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1773626603317
+Risk Level: SAFE
+Probability: 0
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:03:34.256Z]
+User ID: user123@upi
+Transaction ID: TXN-1773626614218
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:05:23.861Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1773626723826
+Risk Level: SAFE
+Probability: 0.007
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:05:26.982Z]
+User ID: user123@upi
+Transaction ID: TXN-1773626726956
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:08:52.921Z]
+User ID: user123@upi
+Transaction ID: TXN-1773626932892
+Risk Level: SAFE
+Probability: 0.011
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:08:59.767Z]
+User ID: user123@upi
+Transaction ID: TXN-1773626939739
+Risk Level: SAFE
+Probability: 0.011
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:09:10.296Z]
+User ID: alice@upi
+Transaction ID: TXN-1773626950273
+Risk Level: SAFE
+Probability: 0.011
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:09:11.261Z]
+User ID: alice@upi
+Transaction ID: TXN-1773626951237
+Risk Level: SAFE
+Probability: 0.011
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:09:11.453Z]
+User ID: alice@upi
+Transaction ID: TXN-1773626951424
+Risk Level: SAFE
+Probability: 0.011
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:09:11.677Z]
+User ID: alice@upi
+Transaction ID: TXN-1773626951648
+Risk Level: SAFE
+Probability: 0.011
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:09:55.604Z]
+User ID: user123@upi
+Transaction ID: TXN-1773626995563
+Risk Level: SAFE
+Probability: 0
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:25:37.813Z]
+User ID: test_verification_user
+Transaction ID: TXN-1773627937734-841
+Risk Level: SAFE
+Probability: 0
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:25:41.695Z]
+User ID: alice@upi
+Transaction ID: TXN-1773627941657-342
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:25:59.875Z]
+User ID: alice@upi
+Transaction ID: TXN-1773627959836-265
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:26:01.495Z]
+User ID: alice@upi
+Transaction ID: TXN-1773627961449-901
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:26:01.830Z]
+User ID: alice@upi
+Transaction ID: TXN-1773627961794-474
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:26:01.982Z]
+User ID: alice@upi
+Transaction ID: TXN-1773627961960-264
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:26:02.170Z]
+User ID: alice@upi
+Transaction ID: TXN-1773627962148-265
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:26:02.370Z]
+User ID: alice@upi
+Transaction ID: TXN-1773627962332-971
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:26:02.732Z]
+User ID: alice@upi
+Transaction ID: TXN-1773627962704-823
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:26:02.905Z]
+User ID: alice@upi
+Transaction ID: TXN-1773627962887-386
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:26:03.107Z]
+User ID: alice@upi
+Transaction ID: TXN-1773627963086-459
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:26:05.939Z]
+User ID: alice@upi
+Transaction ID: TXN-1773627965900-816
+Risk Level: SAFE
+Probability: 0.001
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:27:17.838Z]
+User ID: alice@upi
+Transaction ID: TXN-1773628037815-792
+Risk Level: SAFE
+Probability: 0
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:27:22.984Z]
+User ID: alice@upi
+Transaction ID: TXN-1773628042965-50
+Risk Level: SAFE
+Probability: 0.004
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:32:12.139Z]
+User ID: user123@upi
+Transaction ID: TXN-1773628332065-740
+Risk Level: SAFE
+Probability: 0
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:32:18.105Z]
+User ID: user123@upi
+Transaction ID: TXN-1773628338066-34
+Risk Level: SAFE
+Probability: 0.011
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:32:21.763Z]
+User ID: user123@upi
+Transaction ID: TXN-1773628341733-859
+Risk Level: SAFE
+Probability: 0.011
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:34:04.203Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1773628444175-52
+Risk Level: SAFE
+Probability: 0
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:34:09.054Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1773628449028-889
+Risk Level: SAFE
+Probability: 0.011
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:34:09.724Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1773628449706-868
+Risk Level: SAFE
+Probability: 0.011
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:34:09.946Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1773628449929-801
+Risk Level: SAFE
+Probability: 0.011
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:35:32.889Z]
+User ID: test_verification_user
+Transaction ID: TXN-1773628530599-51
+Risk Level: SAFE
+Probability: 0
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:37:20.295Z]
+User ID: test_verification_user
+Transaction ID: TXN-1773628640240-873
+Risk Level: SAFE
+Probability: 0
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:39:24.266Z]
+User ID: alice@upi
+Transaction ID: TXN-1773628764097-672
+Risk Level: SAFE
+Probability: 0
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:39:28.522Z]
+User ID: alice@upi
+Transaction ID: TXN-1773628768452-454
+Risk Level: SAFE
+Probability: 0.011
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:39:29.538Z]
+User ID: alice@upi
+Transaction ID: TXN-1773628769486-715
+Risk Level: SAFE
+Probability: 0.011
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:39:35.845Z]
+User ID: alice@upi
+Transaction ID: TXN-1773628775808-529
+Risk Level: SAFE
+Probability: 0.007
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:39:38.285Z]
+User ID: alice@upi
+Transaction ID: TXN-1773628778253-816
+Risk Level: SAFE
+Probability: 0.007
+Allowed: true
+---------------------------------------
+
+[2026-03-16T02:43:19.046Z]
+User ID: fraudster999@upi
+Transaction ID: TXN-1773628999009-998
+Risk Level: SAFE
+Probability: 0.011
+Allowed: true
+---------------------------------------
+
+[2026-03-25T08:28:11.709Z]
+User ID: user1@upiuser1@upi
+Transaction ID: TXN-1774427273108-734
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T08:29:43.640Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1774427376791-612
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T08:35:16.504Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1774427708723-992
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T08:35:20.199Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1774427719966-179
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T08:35:21.532Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1774427721292-684
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T08:35:21.969Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1774427721721-209
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T08:35:24.184Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1774427723964-112
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T08:35:28.598Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1774427728349-598
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T08:35:30.623Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1774427730403-570
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T08:36:02.471Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1774427762228-274
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T08:57:44.857Z]
+User ID: alice@upi
+Transaction ID: TXN-1774429064473-439
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T08:57:51.273Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1774429071058-46
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T09:01:05.418Z]
+User ID: test_safe@upi
+Transaction ID: TXN-1774429264635-745
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T09:01:38.038Z]
+User ID: test_safe@upi
+Transaction ID: TXN-1774429296671-149
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T09:03:46.621Z]
+User ID: test_suspicious@upi
+Transaction ID: TXN-1774429426316-631
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T09:07:00.574Z]
+User ID: test_safe@upi
+Transaction ID: TXN-1774429620461-711
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T09:07:40.948Z]
+User ID: test_suspicious@upi
+Transaction ID: TXN-1774429660820-700
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T09:09:59.216Z]
+User ID: test@upi
+Transaction ID: TXN-1774429799084-880
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T09:11:59.472Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1774429919249-17
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T09:12:07.007Z]
+User ID: alice@upi
+Transaction ID: TXN-1774429926803-467
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T09:12:19.903Z]
+User ID: test@upi
+Transaction ID: TXN-1774429939803-310
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T09:12:23.007Z]
+User ID: test@upi
+Transaction ID: TXN-1774429942899-385
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T09:12:45.922Z]
+User ID: test@upi
+Transaction ID: TXN-1774429965824-991
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T09:12:49.143Z]
+User ID: test@upi
+Transaction ID: TXN-1774429969041-370
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T11:11:13.736Z]
+User ID: fraud1@upi
+Transaction ID: TXN-1774437070331-651
+Risk Level: BLOCK
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-25T16:49:24.920Z]
+User ID: user2@upi
+Transaction ID: TXN-1774457363900-407
+Risk Level: BLOCK
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-25T16:54:18.607Z]
+User ID: fraud_user@upi
+Transaction ID: TXN-1774457658056-48
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T16:55:48.780Z]
+User ID: test_user@upi
+Transaction ID: TXN-1774457748265-922
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T16:58:09.608Z]
+User ID: testuser@upi
+Transaction ID: TXN-1774457888919-756
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T17:00:08.285Z]
+User ID: testuser2@upi
+Transaction ID: TXN-1774458007745-519
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T17:01:26.752Z]
+User ID: testuser3@upi
+Transaction ID: TXN-1774458086440-511
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T17:03:32.815Z]
+User ID: user123@upi
+Transaction ID: TXN-1774458212461-815
+Risk Level: BLOCK
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-25T17:08:05.049Z]
+User ID: user123@upi
+Transaction ID: TXN-1774458484747-208
+Risk Level: BLOCK
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-25T17:08:08.493Z]
+User ID: user123@upi
+Transaction ID: TXN-1774458488232-124
+Risk Level: BLOCK
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-25T17:08:11.487Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1774458491217-904
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T17:08:14.653Z]
+User ID: alice@upi
+Transaction ID: TXN-1774458494437-727
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T17:09:17.532Z]
+User ID: alice@upi
+Transaction ID: TXN-1774458557288-994
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T17:09:26.923Z]
+User ID: alice@upi
+Transaction ID: TXN-1774458566631-92
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T17:09:31.593Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1774458571348-844
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-25T17:09:35.229Z]
+User ID: user123@upi
+Transaction ID: TXN-1774458574941-676
+Risk Level: BLOCK
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-25T17:09:37.904Z]
+User ID: user123@upi
+Transaction ID: TXN-1774458577653-828
+Risk Level: BLOCK
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-25T19:04:07.874Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1774465443510-970
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-26T07:29:52.723Z]
+User ID: alice@upi
+Transaction ID: TXN-1774510140313-52
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-26T07:36:30.602Z]
+User ID: alice@upi
+Transaction ID: TXN-1774510589907-884
+Risk Level: BLOCK
+Probability: 0.65
+Allowed: false
+---------------------------------------
+
+[2026-03-26T13:43:32.881Z]
+User ID: fraud1@upi
+Transaction ID: TXN-1774532612792-137
+Risk Level: BLOCK
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-26T13:56:04.435Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1774533364219-179
+Risk Level: SAFE
+Probability: null
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:03:38.988Z]
+User ID: fraud1@upi
+Transaction ID: TXN-1774533817015-409
+Risk Level: FRAUD
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-26T14:10:11.879Z]
+User ID: test_new_user@upi
+Transaction ID: TXN-1774534211814-97
+Risk Level: SAFE
+Probability: 0.002
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:12:28.058Z]
+User ID: alice@upi
+Transaction ID: TXN-1774534344633-503
+Risk Level: SAFE
+Probability: 0.008
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:12:31.891Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1774534351831-144
+Risk Level: SAFE
+Probability: 0.005
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:12:38.200Z]
+User ID: alice@upi
+Transaction ID: TXN-1774534358129-171
+Risk Level: SAFE
+Probability: 0.031
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:12:43.234Z]
+User ID: alice@upi
+Transaction ID: TXN-1774534363136-583
+Risk Level: SAFE
+Probability: 0.007
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:17:35.808Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1774534655765-798
+Risk Level: SAFE
+Probability: 0.008
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:19:06.363Z]
+User ID: alice@upifraud_tester@upi
+Transaction ID: TXN-1774534746332-774
+Risk Level: SAFE
+Probability: 0.007
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:19:30.034Z]
+User ID: fraud_tester@upi
+Transaction ID: TXN-1774534770001-532
+Risk Level: FRAUD
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-26T14:22:20.008Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1774534932009-825
+Risk Level: SAFE
+Probability: 0.009
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:22:24.399Z]
+User ID: user123@upi
+Transaction ID: TXN-1774534944359-61
+Risk Level: FRAUD
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-26T14:22:27.312Z]
+User ID: user123@upi
+Transaction ID: TXN-1774534947258-503
+Risk Level: FRAUD
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-26T14:22:29.335Z]
+User ID: alice@upi
+Transaction ID: TXN-1774534949294-28
+Risk Level: SAFE
+Probability: 0.009
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:22:34.221Z]
+User ID: alice@upi
+Transaction ID: TXN-1774534954163-930
+Risk Level: SAFE
+Probability: 0.019
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:22:36.350Z]
+User ID: alice@upi
+Transaction ID: TXN-1774534956307-510
+Risk Level: SAFE
+Probability: 0.007
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:22:38.708Z]
+User ID: alice@upi
+Transaction ID: TXN-1774534958600-467
+Risk Level: SAFE
+Probability: 0.007
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:22:46.533Z]
+User ID: alice@upifraud_tester@upi
+Transaction ID: TXN-1774534966496-1
+Risk Level: SAFE
+Probability: 0.007
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:22:49.738Z]
+User ID: user123@upi
+Transaction ID: TXN-1774534969677-623
+Risk Level: FRAUD
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-26T14:22:53.731Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1774534973673-550
+Risk Level: SAFE
+Probability: 0.019
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:22:57.185Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1774534977142-343
+Risk Level: SAFE
+Probability: 0.018
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:26:40.305Z]
+User ID: alice@upi
+Transaction ID: TXN-1774535200262-823
+Risk Level: SAFE
+Probability: 0.016
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:26:44.001Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1774535203963-298
+Risk Level: SAFE
+Probability: 0.009
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:27:43.879Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1774535263842-548
+Risk Level: SAFE
+Probability: 0.005
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:27:46.627Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1774535266596-920
+Risk Level: SAFE
+Probability: 0.003
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:27:49.270Z]
+User ID: alice@upi
+Transaction ID: TXN-1774535269239-946
+Risk Level: SAFE
+Probability: 0.013
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:27:56.477Z]
+User ID: alice@upifraud_tester@upi
+Transaction ID: TXN-1774535276442-852
+Risk Level: SAFE
+Probability: 0.013
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:28:06.568Z]
+User ID: alice@upifraud_tester@upi
+Transaction ID: TXN-1774535286529-78
+Risk Level: SAFE
+Probability: 0.013
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:28:12.851Z]
+User ID: alice@upifraud_tester@upi
+Transaction ID: TXN-1774535292810-971
+Risk Level: SAFE
+Probability: 0.007
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:29:45.281Z]
+User ID: user123@upi
+Transaction ID: TXN-1774535385239-824
+Risk Level: FRAUD
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-26T14:29:52.785Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1774535392754-47
+Risk Level: SAFE
+Probability: 0.009
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:29:55.202Z]
+User ID: user123@upi
+Transaction ID: TXN-1774535395167-557
+Risk Level: FRAUD
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-26T14:29:56.825Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1774535396789-279
+Risk Level: SAFE
+Probability: 0.005
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:29:58.480Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1774535398437-34
+Risk Level: SAFE
+Probability: 0.018
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:33:22.037Z]
+User ID: user567@upi
+Transaction ID: TXN-1774535602000-556
+Risk Level: FRAUD
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-26T14:33:25.185Z]
+User ID: user567@upi
+Transaction ID: TXN-1774535605149-826
+Risk Level: FRAUD
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-26T14:33:28.271Z]
+User ID: user567@upi
+Transaction ID: TXN-1774535608235-43
+Risk Level: FRAUD
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-26T14:33:31.224Z]
+User ID: user567@upi
+Transaction ID: TXN-1774535611194-437
+Risk Level: FRAUD
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-26T14:35:06.183Z]
+User ID: user343@upi
+Transaction ID: TXN-1774535706141-995
+Risk Level: SAFE
+Probability: 0.056
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:35:22.926Z]
+User ID: alice@upi
+Transaction ID: TXN-1774535722893-473
+Risk Level: SAFE
+Probability: 0.003
+Allowed: true
+---------------------------------------
+
+[2026-03-26T14:37:07.209Z]
+User ID: user466@upi
+Transaction ID: TXN-1774535827164-144
+Risk Level: FRAUD
+Probability: 0.999
+Allowed: false
+---------------------------------------
+
+[2026-03-26T14:39:10.260Z]
+User ID: alice@upi
+Transaction ID: TXN-1774535950225-61
+Risk Level: SAFE
+Probability: 0.022
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:21:31.703Z]
+User ID: user1@upi
+Transaction ID: TXN-1774542091631-402
+Risk Level: SAFE
+Probability: 0.002
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:22:22.513Z]
+User ID: alice@upi
+Transaction ID: TXN-1774542142456-465
+Risk Level: SAFE
+Probability: 0.002
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:22:26.491Z]
+User ID: alice@upi
+Transaction ID: TXN-1774542146437-104
+Risk Level: SAFE
+Probability: 0.035
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:22:28.945Z]
+User ID: user123@upi
+Transaction ID: TXN-1774542148890-668
+Risk Level: SAFE
+Probability: 0.014
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:22:30.555Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1774542150514-950
+Risk Level: SAFE
+Probability: 0.017
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:22:32.115Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1774542152065-648
+Risk Level: SAFE
+Probability: 0.003
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:22:33.748Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1774542153703-833
+Risk Level: SAFE
+Probability: 0.025
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:27:05.668Z]
+User ID: fraus
+Transaction ID: TXN-1774542425618-303
+Risk Level: SAFE
+Probability: 0.025
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:27:10.149Z]
+User ID: bob.smith@upi
+Transaction ID: TXN-1774542430094-542
+Risk Level: SAFE
+Probability: 0.005
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:27:12.049Z]
+User ID: user123@upi
+Transaction ID: TXN-1774542431983-949
+Risk Level: SAFE
+Probability: 0.005
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:27:13.974Z]
+User ID: user123@upi
+Transaction ID: TXN-1774542433925-720
+Risk Level: SAFE
+Probability: 0.005
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:27:15.467Z]
+User ID: alice@upi
+Transaction ID: TXN-1774542435424-64
+Risk Level: SAFE
+Probability: 0.019
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:32:25.243Z]
+User ID: alice@upi
+Transaction ID: TXN-1774542745182-990
+Risk Level: SAFE
+Probability: 0.007
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:32:34.487Z]
+User ID: john.doe@upi
+Transaction ID: TXN-1774542754423-225
+Risk Level: SAFE
+Probability: 0.005
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:32:37.476Z]
+User ID: user123@upi
+Transaction ID: TXN-1774542757426-771
+Risk Level: SAFE
+Probability: 0.018
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:36:01.859Z]
+User ID: user123@upi
+Transaction ID: TXN-1774542961807-698
+Risk Level: SAFE
+Probability: 0.017
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:36:04.874Z]
+User ID: user538@upi
+Transaction ID: TXN-1774542964820-300
+Risk Level: SAFE
+Probability: 0.075
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:38:35.557Z]
+User ID: user538@upi
+Transaction ID: TXN-1774543115509-885
+Risk Level: SAFE
+Probability: 0.075
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:38:45.570Z]
+User ID: user538@upi
+Transaction ID: TXN-1774543125523-972
+Risk Level: SAFE
+Probability: 0.075
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:38:49.821Z]
+User ID: user538@upi
+Transaction ID: TXN-1774543129766-256
+Risk Level: SAFE
+Probability: 0.075
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:38:51.387Z]
+User ID: user538@upi
+Transaction ID: TXN-1774543131337-698
+Risk Level: SAFE
+Probability: 0.075
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:38:51.743Z]
+User ID: user538@upi
+Transaction ID: TXN-1774543131700-374
+Risk Level: SAFE
+Probability: 0.075
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:38:52.086Z]
+User ID: user538@upi
+Transaction ID: TXN-1774543132050-346
+Risk Level: SAFE
+Probability: 0.075
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:38:52.451Z]
+User ID: user538@upi
+Transaction ID: TXN-1774543132399-393
+Risk Level: SAFE
+Probability: 0.075
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:48:38.133Z]
+User ID: user580@upi
+Transaction ID: TXN-1774543717771-391
+Risk Level: SAFE
+Probability: 0.066
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:48:44.292Z]
+User ID: user152@upi
+Transaction ID: TXN-1774543723920-813
+Risk Level: SAFE
+Probability: 0.006
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:48:49.446Z]
+User ID: user747@upi
+Transaction ID: TXN-1774543729090-894
+Risk Level: FRAUD
+Probability: 0.999
+Allowed: false
+---------------------------------------
+
+[2026-03-26T16:48:54.862Z]
+User ID: user316@upi
+Transaction ID: TXN-1774543734522-183
+Risk Level: SAFE
+Probability: 0.006
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:53:58.333Z]
+User ID: fraud23@upi
+Transaction ID: TXN-1774544037907-340
+Risk Level: FRAUD
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-26T16:56:30.357Z]
+User ID: user829@upi
+Transaction ID: TXN-1774544189959-335
+Risk Level: SAFE
+Probability: 0.078
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:56:33.686Z]
+User ID: user179@upi
+Transaction ID: TXN-1774544193311-871
+Risk Level: SAFE
+Probability: 0.195
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:56:37.934Z]
+User ID: user179@upi
+Transaction ID: TXN-1774544197551-795
+Risk Level: SAFE
+Probability: 0.195
+Allowed: true
+---------------------------------------
+
+[2026-03-26T16:56:42.583Z]
+User ID: user858@upi
+Transaction ID: TXN-1774544202204-994
+Risk Level: FRAUD
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-26T16:57:23.829Z]
+User ID: user215@upi
+Transaction ID: TXN-1774544243454-908
+Risk Level: FRAUD
+Probability: 0.998
+Allowed: false
+---------------------------------------
+
+[2026-03-26T16:57:26.932Z]
+User ID: user316@upi
+Transaction ID: TXN-1774544246211-616
+Risk Level: SAFE
+Probability: 0.006
+Allowed: true
+---------------------------------------
+
+[2026-03-26T17:57:03.076Z]
+User ID: user772@upi
+Transaction ID: TXN-1774547819435-703
+Risk Level: SAFE
+Probability: 0.03
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:34:38.968Z]
+User ID: user103@upi
+Transaction ID: TXN-1774549984589-993
+Risk Level: FRAUD
+Probability: 0.999
+Allowed: false
+---------------------------------------
+
+[2026-03-26T18:34:39.045Z]
+User ID: fraud5@upi
+Transaction ID: TXN-1774550002769-748
+Risk Level: FRAUD
+Probability: 0.999
+Allowed: false
+---------------------------------------
+
+[2026-03-26T18:34:39.118Z]
+User ID: user233@upi
+Transaction ID: TXN-1774550059452-705
+Risk Level: FRAUD
+Probability: 0.999
+Allowed: false
+---------------------------------------
+
+[2026-03-26T18:36:08.037Z]
+User ID: user146@upi
+Transaction ID: TXN-1774550167832-215
+Risk Level: SAFE
+Probability: 0.003
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:36:10.409Z]
+User ID: user932@upi
+Transaction ID: TXN-1774550170171-71
+Risk Level: SAFE
+Probability: 0.031
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:36:53.496Z]
+User ID: user477@upi
+Transaction ID: TXN-1774550213284-454
+Risk Level: SAFE
+Probability: 0.125
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:36:59.591Z]
+User ID: user561@upi
+Transaction ID: TXN-1774550219411-256
+Risk Level: SAFE
+Probability: 0.052
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:37:03.521Z]
+User ID: user556@upi
+Transaction ID: TXN-1774550223360-33
+Risk Level: SAFE
+Probability: 0.002
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:39:14.999Z]
+User ID: user283@upi
+Transaction ID: TXN-1774550354777-617
+Risk Level: SAFE
+Probability: 0.11
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:39:25.159Z]
+User ID: user273@upi
+Transaction ID: TXN-1774550364952-251
+Risk Level: SAFE
+Probability: 0.08
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:39:28.618Z]
+User ID: user12@upi
+Transaction ID: TXN-1774550368417-241
+Risk Level: FRAUD
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-26T18:53:52.309Z]
+User ID: user489@upi
+Transaction ID: TXN-1774551232058-564
+Risk Level: SAFE
+Probability: 0.003
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:54:25.213Z]
+User ID: user361@upi
+Transaction ID: TXN-1774551264989-491
+Risk Level: SAFE
+Probability: 0.005
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:54:29.964Z]
+User ID: user374@upi
+Transaction ID: TXN-1774551269563-499
+Risk Level: SAFE
+Probability: 0.041
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:54:39.701Z]
+User ID: user500@upi
+Transaction ID: TXN-1774551279506-280
+Risk Level: SAFE
+Probability: 0.012
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:54:47.078Z]
+User ID: fraud28@upi
+Transaction ID: TXN-1774551286862-31
+Risk Level: SAFE
+Probability: 0.346
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:54:49.127Z]
+User ID: fraud28@upi
+Transaction ID: TXN-1774551288957-675
+Risk Level: SAFE
+Probability: 0.346
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:54:50.573Z]
+User ID: fraud28@upi
+Transaction ID: TXN-1774551290379-226
+Risk Level: SAFE
+Probability: 0.346
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:54:50.898Z]
+User ID: fraud28@upi
+Transaction ID: TXN-1774551290733-448
+Risk Level: SAFE
+Probability: 0.346
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:54:51.301Z]
+User ID: fraud28@upi
+Transaction ID: TXN-1774551291122-775
+Risk Level: SAFE
+Probability: 0.346
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:54:51.665Z]
+User ID: fraud28@upi
+Transaction ID: TXN-1774551291483-581
+Risk Level: SAFE
+Probability: 0.346
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:54:52.072Z]
+User ID: fraud28@upi
+Transaction ID: TXN-1774551291897-292
+Risk Level: SAFE
+Probability: 0.346
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:55:01.439Z]
+User ID: fraud28@upi
+Transaction ID: TXN-1774551301257-300
+Risk Level: SAFE
+Probability: 0.346
+Allowed: true
+---------------------------------------
+
+[2026-03-26T18:55:08.521Z]
+User ID: fraud34@upi
+Transaction ID: TXN-1774551308340-925
+Risk Level: FRAUD
+Probability: 1
+Allowed: false
+---------------------------------------
+
+[2026-03-26T18:55:25.818Z]
+User ID: user829@upi
+Transaction ID: TXN-1774551325651-972
+Risk Level: SAFE
+Probability: 0.078
+Allowed: true
+---------------------------------------
+
+[2026-03-26T19:07:18.336Z]
+User ID: user180@upi
+Transaction ID: TXN-1774552038090-920
+Risk Level: SAFE
+Probability: 0.03
+Allowed: true
+---------------------------------------
+
+[2026-03-26T19:07:32.967Z]
+User ID: fraud9@upi
+Transaction ID: TXN-1774552052724-969
+Risk Level: FRAUD
+Probability: 1
+Allowed: false
+---------------------------------------

@@ -1,0 +1,3 @@
+upi_id,tx_timestamp,amount,tx_status,is_refund,device_id,geo_location,upi_created_date,is_fraud_txn
+safe1@upi,2025-01-01 10:00:00,1200,success,0,android_1,Delhi,2023-01-01,0
+safe2@upi,2025-01-02 11:00:00,900,success,0,android_1,Delhi,2023-02-01,0

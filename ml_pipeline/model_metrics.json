@@ -1,0 +1,13 @@
+{
+  "accuracy": 0.91,
+  "precision": 0.47,
+  "recall": 0.62,
+  "f1_score": 0.54,
+  "featureImportance": [
+    { "feature": "Transaction Amount", "importance": 35 },
+    { "feature": "Location Anomaly", "importance": 25 },
+    { "feature": "Device History", "importance": 20 },
+    { "feature": "Time Pattern", "importance": 15 },
+    { "feature": "Recipient Trust Score", "importance": 5 }
+  ]
+}
