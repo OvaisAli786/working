@@ -124,17 +124,35 @@ export default function TransactionSimulator() {
 
         try {
             const response = await uploadTransactionsCSV(formDataUpload);
-            if (response.data.success) {
-                toast.success(`Successfully uploaded and parsed ${response.data.rowCount} transactions.`);
-                setCsvFile(null);
-                setBatchResults(response.data.predictions || null);
-                
-                // Clear single transaction result if showing warning
-                if (result?.status === "history_required") {
-                    setResult(null);
-                }
+            const data = response.data;
 
-                // Reset the file input if possible
+            if (data.success) {
+                const rowCount = data.rowCount ?? 0;
+                const status = (data.status || "SAFE").toLowerCase();
+                const riskScore = data.risk_score ?? 0;
+
+                toast.success(`Successfully uploaded and analysed ${rowCount} transactions.`);
+                setCsvFile(null);
+
+                // Clear any stale single-transaction result
+                setResult(null);
+
+                // Set the batch summary into the result card
+                setResult({
+                    status: status,           // "safe" | "suspicious" | "fraud"
+                    riskScore: riskScore,
+                    reason: data.ml_message || (
+                        status === "fraud"      ? `⚠️ High fraud risk detected across ${rowCount} records. Review immediately.` :
+                        status === "suspicious" ? `⚠️ Suspicious patterns found in ${rowCount} records. Further review recommended.` :
+                                                  `✅ ${rowCount} records analysed — transaction patterns appear normal.`
+                    ),
+                    details: { batchSize: rowCount }
+                });
+
+                // Also populate the per-user predictions table if available
+                // (removed - showing combined result card only)
+
+                // Reset the file input
                 const fileInput = document.getElementById("csvUpload");
                 if (fileInput) fileInput.value = "";
             }
@@ -318,16 +336,18 @@ export default function TransactionSimulator() {
                                 </form>
                             </CardContent>
                         </Card>
+                    </div>
 
-                        {/* Result Display */}
-                        <AnimatePresence mode="wait">
-                            {result && (
-                                <motion.div
-                                    initial={{ opacity: 0, scale: 0.9 }}
-                                    animate={{ opacity: 1, scale: 1 }}
-                                    exit={{ opacity: 0, scale: 0.9 }}
-                                    transition={{ duration: 0.5 }}
-                                >
+                    {/* Result Display — full width below the forms */}
+                    <AnimatePresence mode="wait">
+                        {result && (
+                            <motion.div
+                                initial={{ opacity: 0, scale: 0.9 }}
+                                animate={{ opacity: 1, scale: 1 }}
+                                exit={{ opacity: 0, scale: 0.9 }}
+                                transition={{ duration: 0.5 }}
+                                className="mt-8"
+                            >
                                     <Card className={`glass-card border-2 ${
                                         result.status === "fraud" ? "border-red-600 shadow-[0_0_15px_rgba(220,38,38,0.5)]" 
                                         : result.status === "suspicious" ? "border-orange-500 shadow-[0_0_15px_rgba(249,115,22,0.5)]" 
@@ -335,152 +355,137 @@ export default function TransactionSimulator() {
                                         : result.status === "history_required" ? "border-purple-500/50"
                                         : "border-border/50"
                                     }`}>
-                                        <CardHeader>
-                                            <CardTitle className="flex items-center justify-between text-2xl">
-                                                <span>Analysis Result</span>
-                                                {result.status === "suspicious" ? (
-                                                    <AlertTriangle className="h-8 w-8 text-destructive" />
+                                        <CardContent className="p-8">
+                                            {/* Top row: title + status badge */}
+                                            <div className="flex items-center justify-between mb-8">
+                                                <h3 className="text-2xl font-bold tracking-tight">Analysis Result</h3>
+                                                {result.status === "fraud" ? (
+                                                    <span className="flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-semibold bg-red-500/15 text-red-400 border border-red-500/30">
+                                                        <AlertTriangle className="h-4 w-4" /> FRAUD DETECTED
+                                                    </span>
+                                                ) : result.status === "suspicious" ? (
+                                                    <span className="flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-semibold bg-orange-500/15 text-orange-400 border border-orange-500/30">
+                                                        <AlertTriangle className="h-4 w-4" /> SUSPICIOUS
+                                                    </span>
                                                 ) : result.status === "safe" ? (
-                                                    <CheckCircle className="h-8 w-8 text-success" />
+                                                    <span className="flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+                                                        <CheckCircle className="h-4 w-4" /> SAFE
+                                                    </span>
                                                 ) : result.status === "history_required" ? (
-                                                    <UploadCloud className="h-8 w-8 text-purple-500" />
-                                                ) : (
-                                                    <RefreshCw className="h-8 w-8 text-muted-foreground" />
-                                                )}
-                                            </CardTitle>
-                                        </CardHeader>
-                                        <CardContent className="space-y-6">
-                                            {result.transactionId && (
-                                                <div className="p-4 rounded-lg glass-card">
-                                                    <div className="text-sm text-muted-foreground mb-1">Transaction ID</div>
-                                                    <div className="text-xl font-mono font-bold">{result.transactionId}</div>
-                                                </div>
-                                            )}
-
-                                            <div className="p-4 rounded-lg glass-card">
-                                                <div className="text-sm text-muted-foreground mb-1">Status</div>
-                                                <div className={`text-2xl font-bold ${
-                                                    result.status === "fraud" ? "text-red-500 animate-pulse" 
-                                                    : result.status === "suspicious" ? "text-orange-500" 
-                                                    : result.status === "safe" ? "text-success" 
-                                                    : result.status === "history_required" ? "text-purple-500"
-                                                    : "text-muted-foreground"
-                                                }`}>
-                                                    {result.status.toUpperCase()}
-                                                </div>
+                                                    <span className="flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-semibold bg-purple-500/15 text-purple-400 border border-purple-500/30">
+                                                        <UploadCloud className="h-4 w-4" /> HISTORY REQUIRED
+                                                    </span>
+                                                ) : null}
                                             </div>
 
-                                            {result.riskScore !== undefined && (
-                                                <div className="p-4 rounded-lg glass-card">
-                                                    <div className="text-sm text-muted-foreground mb-3">Risk Score</div>
-                                                    <div className="flex items-center gap-4">
-                                                        <Progress
-                                                            value={result.riskScore}
-                                                            className={`flex-1 ${result.status === "suspicious" ? "[&>div]:bg-destructive" : result.status === "safe" ? "[&>div]:bg-success" : "[&>div]:bg-muted"}`}
-                                                        />
-                                                        <span className="text-3xl font-bold">{result.riskScore}%</span>
+                                            {/* Main 3-column layout */}
+                                            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+
+                                                {/* LEFT: Transaction ID + Status */}
+                                                <div className="space-y-6">
+                                                    {result.transactionId && (
+                                                        <div>
+                                                            <div className="text-sm font-semibold text-foreground/60 uppercase tracking-widest mb-2">Transaction ID</div>
+                                                            <div className="text-base font-mono font-semibold text-foreground/90 bg-white/5 px-4 py-3 rounded-lg border border-white/10 break-all">
+                                                                {result.transactionId}
+                                                            </div>
+                                                        </div>
+                                                    )}
+                                                    <div>
+                                                        <div className="text-sm font-semibold text-foreground/60 uppercase tracking-widest mb-2">Status</div>
+                                                        <div className="flex items-center gap-3">
+                                                            <span className={`h-3.5 w-3.5 rounded-full ${
+                                                                result.status === "fraud"        ? "bg-red-500 shadow-[0_0_12px_rgba(239,68,68,0.7)]"
+                                                                : result.status === "suspicious" ? "bg-orange-500 shadow-[0_0_12px_rgba(249,115,22,0.7)]"
+                                                                : result.status === "safe"       ? "bg-emerald-500 shadow-[0_0_12px_rgba(16,185,129,0.7)]"
+                                                                : "bg-purple-500"
+                                                            }`} />
+                                                            <span className={`text-2xl font-extrabold tracking-wide ${
+                                                                result.status === "fraud"        ? "text-red-400"
+                                                                : result.status === "suspicious" ? "text-orange-400"
+                                                                : result.status === "safe"       ? "text-emerald-400"
+                                                                : "text-purple-400"
+                                                            }`}>
+                                                                {result.status.toUpperCase()}
+                                                            </span>
+                                                        </div>
                                                     </div>
                                                 </div>
-                                            )}
 
-                                            <div className="p-4 rounded-lg glass-card">
-                                                <div className="text-sm text-muted-foreground mb-1">Analysis / Next Steps</div>
-                                                <p className="text-foreground leading-relaxed">{result.reason}</p>
+                                                {/* CENTRE: Risk Score Gauge */}
+                                                {result.riskScore !== undefined && (() => {
+                                                    const score = result.riskScore;
+                                                    const isFraud = result.status === "fraud";
+                                                    const isSuspicious = result.status === "suspicious";
+                                                    const color = isFraud ? "#ef4444" : isSuspicious ? "#f97316" : "#22c55e";
+                                                    const bgGlow = isFraud ? "rgba(239,68,68,0.12)" : isSuspicious ? "rgba(249,115,22,0.12)" : "rgba(34,197,94,0.12)";
+
+                                                    return (
+                                                        <div className="flex flex-col items-center justify-center gap-3 rounded-2xl py-6"
+                                                             style={{ background: `radial-gradient(circle at center, ${bgGlow}, transparent 70%)` }}>
+                                                            <div className="text-sm font-semibold text-foreground/60 uppercase tracking-widest">Risk Score</div>
+
+                                                            {/* CSS conic-gradient ring */}
+                                                            <div style={{
+                                                                width: 160,
+                                                                height: 160,
+                                                                borderRadius: "50%",
+                                                                background: `conic-gradient(${color} ${score * 3.6}deg, rgba(255,255,255,0.07) 0deg)`,
+                                                                boxShadow: `0 0 24px ${color}40`,
+                                                                padding: 12,
+                                                                display: "flex",
+                                                                alignItems: "center",
+                                                                justifyContent: "center"
+                                                            }}>
+                                                                {/* Inner filled circle (mask) */}
+                                                                <div style={{
+                                                                    width: "100%",
+                                                                    height: "100%",
+                                                                    borderRadius: "50%",
+                                                                    background: "hsl(var(--background))",
+                                                                    display: "flex",
+                                                                    flexDirection: "column",
+                                                                    alignItems: "center",
+                                                                    justifyContent: "center",
+                                                                    gap: 2
+                                                                }}>
+                                                                    <span style={{ color, fontSize: 38, fontWeight: 900, lineHeight: 1 }}>{score}</span>
+                                                                    <span style={{ color: "rgba(255,255,255,0.45)", fontSize: 11, fontWeight: 600, letterSpacing: "0.15em" }}>RISK SCORE</span>
+                                                                </div>
+                                                            </div>
+
+                                                            {/* Risk level badge */}
+                                                            <div className="px-4 py-1.5 rounded-full text-sm font-semibold border"
+                                                                 style={{ color, borderColor: `${color}40`, backgroundColor: `${color}15` }}>
+                                                                {isFraud ? "🔴 High Risk" : isSuspicious ? "🟠 Medium Risk" : "🟢 Low Risk"}
+                                                            </div>
+                                                        </div>
+                                                    );
+                                                })()}
+
+                                                {/* RIGHT: Analysis */}
+                                                <div className="flex flex-col justify-center">
+                                                    <div className="text-sm font-semibold text-foreground/60 uppercase tracking-widest mb-3">Analysis</div>
+                                                    <p className="text-base text-foreground/80 leading-relaxed">{result.reason}</p>
+                                                    {result.details?.batchSize && (
+                                                        <div className="mt-4 flex items-center gap-2 text-sm text-muted-foreground">
+                                                            <span className="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 font-mono font-semibold">{result.details.batchSize}</span>
+                                                            <span>records analysed</span>
+                                                        </div>
+                                                    )}
+                                                </div>
                                             </div>
 
-                                            <Button
-                                                onClick={resetForm}
-                                                className="w-full"
-                                                variant="outline"
-                                            >
+                                            {/* Clear button */}
+                                            <Button onClick={resetForm} className="w-full mt-8" variant="outline">
                                                 Clear Transaction
                                             </Button>
                                         </CardContent>
                                     </Card>
-                                </motion.div>
-                            )}
-                        </AnimatePresence>
-                    </div>
-
-                    {/* Batch Results Table */}
-                    <AnimatePresence>
-                        {batchResults && batchResults.length > 0 && (
-                            <motion.div
-                                initial={{ opacity: 0, y: 20 }}
-                                animate={{ opacity: 1, y: 0 }}
-                                exit={{ opacity: 0, y: 20 }}
-                                transition={{ duration: 0.5 }}
-                                className="mt-8"
-                            >
-                                <Card className="glass-card border-border/50">
-                                    <CardHeader>
-                                        <CardTitle className="text-2xl flex items-center justify-between">
-                                            <span>Batch Analysis Results</span>
-                                            <span className="text-sm font-normal text-muted-foreground">
-                                                {batchResults.length} records processed
-                                            </span>
-                                        </CardTitle>
-                                    </CardHeader>
-                                    <CardContent>
-                                        <div className="rounded-md border border-border/50 overflow-hidden">
-                                            <div className="max-h-[400px] overflow-auto">
-                                                <table className="w-full text-sm text-left">
-                                                    <thead className="text-xs uppercase bg-black/20 sticky top-0 backdrop-blur-md">
-                                                        <tr>
-                                                            <th className="px-6 py-3">Row</th>
-                                                            <th className="px-6 py-3">Status</th>
-                                                            <th className="px-6 py-3">Risk Score</th>
-                                                            <th className="px-6 py-3">Original Values</th>
-                                                        </tr>
-                                                    </thead>
-                                                    <tbody>
-                                                        {batchResults.map((row, idx) => {
-                                                            const riskScore = Math.round(row.fraud_probability * 100);
-                                                            const riskLevel = row.risk_level || (riskScore >= 70 ? 'FRAUD' : riskScore >= 40 ? 'SUSPICIOUS' : 'SAFE');
-                                                            
-                                                            return (
-                                                                <tr key={idx} className="border-b border-border/20 hover:bg-white/5 transition-colors">
-                                                                    <td className="px-6 py-4 font-medium">#{idx + 1}</td>
-                                                                    <td className="px-6 py-4">
-                                                                        <span className={`px-2 py-1 rounded-full text-xs font-medium ${
-                                                                            riskLevel === 'FRAUD' ? 'bg-destructive/40 text-red-400 border border-destructive' : 
-                                                                            riskLevel === 'SUSPICIOUS' ? 'bg-orange-500/20 text-orange-400 border border-orange-500/50' : 
-                                                                            'bg-success/20 text-success'
-                                                                        }`}>
-                                                                            {riskLevel}
-                                                                        </span>
-                                                                    </td>
-                                                                    <td className="px-6 py-4">
-                                                                        <div className="flex items-center gap-2">
-                                                                            <Progress 
-                                                                                value={riskScore} 
-                                                                                className={`w-24 h-2 ${riskLevel === 'FRAUD' || riskLevel === 'SUSPICIOUS' ? '[&>div]:bg-destructive' : '[&>div]:bg-success'}`}
-                                                                            />
-                                                                            <span className={riskLevel !== 'SAFE' ? 'text-destructive font-bold' : ''}>
-                                                                                {riskScore}%
-                                                                            </span>
-                                                                        </div>
-                                                                    </td>
-                                                                    <td className="px-6 py-4 font-mono text-xs max-w-[200px] truncate text-muted-foreground" title={row.upi_id}>
-                                                                        User: {row.upi_id}
-                                                                    </td>
-                                                                </tr>
-                                                            );
-                                                        })}
-                                                    </tbody>
-                                                </table>
-                                            </div>
-                                        </div>
-                                        <div className="mt-4 flex justify-end">
-                                            <Button variant="outline" onClick={() => setBatchResults(null)}>
-                                                Clear Results
-                                            </Button>
-                                        </div>
-                                    </CardContent>
-                                </Card>
                             </motion.div>
                         )}
                     </AnimatePresence>
+
                 </motion.div>
             </main>
         </div>

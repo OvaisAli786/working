@@ -1654,3 +1654,195 @@ Risk Level: FRAUD
 Probability: 1
 Allowed: false
 ---------------------------------------
+
+[2026-03-27T11:09:14.554Z]
+User ID: user730@upi
+Transaction ID: TXN-1774609719043-941
+Risk Level: SAFE
+Probability: 0.274
+Allowed: true
+---------------------------------------
+
+[2026-03-27T11:09:27.091Z]
+User ID: fraud52@upi
+Transaction ID: TXN-1774609766762-526
+Risk Level: FRAUD
+Probability: 0.982
+Allowed: false
+---------------------------------------
+
+[2026-03-27T11:12:27.145Z]
+User ID: user659@upi
+Transaction ID: TXN-1774609946800-324
+Risk Level: SAFE
+Probability: 0.371
+Allowed: true
+---------------------------------------
+
+[2026-03-27T11:12:32.233Z]
+User ID: user321@upi
+Transaction ID: TXN-1774609951782-301
+Risk Level: SAFE
+Probability: 0.103
+Allowed: true
+---------------------------------------
+
+[2026-03-27T11:27:20.668Z]
+User ID: user630@upi
+Transaction ID: TXN-1774610839747-171
+Risk Level: SAFE
+Probability: 0.17
+Allowed: true
+---------------------------------------
+
+[2026-03-27T11:32:30.024Z]
+User ID: user274@upi
+Transaction ID: TXN-1774611149463-545
+Risk Level: SAFE
+Probability: 0.028
+Allowed: true
+---------------------------------------
+
+[2026-03-27T11:32:39.543Z]
+User ID: fraud38@upi
+Transaction ID: TXN-1774611158914-975
+Risk Level: FRAUD
+Probability: 0.985
+Allowed: false
+---------------------------------------
+
+[2026-03-27T11:34:48.333Z]
+User ID: user132@upi
+Transaction ID: TXN-1774611287941-770
+Risk Level: SAFE
+Probability: 0.264
+Allowed: true
+---------------------------------------
+
+[2026-03-27T11:34:53.532Z]
+User ID: user608@upi
+Transaction ID: TXN-1774611293125-945
+Risk Level: SAFE
+Probability: 0.071
+Allowed: true
+---------------------------------------
+
+[2026-03-27T11:34:58.496Z]
+User ID: user858@upi
+Transaction ID: TXN-1774611298076-217
+Risk Level: SAFE
+Probability: 0.096
+Allowed: true
+---------------------------------------
+
+[2026-03-27T11:37:39.467Z]
+User ID: user385@upi
+Transaction ID: TXN-1774611459113-440
+Risk Level: SAFE
+Probability: 0.096
+Allowed: true
+---------------------------------------
+
+[2026-03-27T11:37:42.328Z]
+User ID: user579@upi
+Transaction ID: TXN-1774611461706-623
+Risk Level: SAFE
+Probability: 0.084
+Allowed: true
+---------------------------------------
+
+[2026-03-27T11:37:44.528Z]
+User ID: fraud31@upi
+Transaction ID: TXN-1774611464194-169
+Risk Level: FRAUD
+Probability: 0.992
+Allowed: false
+---------------------------------------
+
+[2026-03-27T11:38:00.079Z]
+User ID: user539@upi
+Transaction ID: TXN-1774611479683-876
+Risk Level: SAFE
+Probability: 0.101
+Allowed: true
+---------------------------------------
+
+[2026-03-27T11:39:58.814Z]
+User ID: user28@upi
+Transaction ID: TXN-1774611592664-194
+Risk Level: SAFE
+Probability: 0.018
+Allowed: true
+---------------------------------------
+
+[2026-03-27T11:40:18.834Z]
+User ID: user868@upi
+Transaction ID: TXN-1774611618442-55
+Risk Level: SAFE
+Probability: 0.262
+Allowed: true
+---------------------------------------
+
+[2026-03-27T11:46:56.097Z]
+User ID: user705@upi
+Transaction ID: TXN-1774612015550-973
+Risk Level: SAFE
+Probability: 0.306
+Allowed: true
+---------------------------------------
+
+[2026-03-27T11:47:09.699Z]
+User ID: fraud12@upi
+Transaction ID: TXN-1774612029344-326
+Risk Level: FRAUD
+Probability: 0.981
+Allowed: false
+---------------------------------------
+
+[2026-03-27T11:49:05.338Z]
+User ID: fraud15@upi
+Transaction ID: TXN-1774612144962-544
+Risk Level: FRAUD
+Probability: 0.973
+Allowed: false
+---------------------------------------
+
+[2026-03-27T11:49:13.583Z]
+User ID: user906@upi
+Transaction ID: TXN-1774612153204-272
+Risk Level: SAFE
+Probability: 0.201
+Allowed: true
+---------------------------------------
+
+[2026-03-27T11:50:33.221Z]
+User ID: user906@upi
+Transaction ID: TXN-1774612232868-313
+Risk Level: SAFE
+Probability: 0.201
+Allowed: true
+---------------------------------------
+
+[2026-03-27T11:50:37.533Z]
+User ID: user865@upi
+Transaction ID: TXN-1774612237157-89
+Risk Level: SAFE
+Probability: 0.024
+Allowed: true
+---------------------------------------
+
+[2026-03-27T12:08:14.499Z]
+User ID: user454@upi
+Transaction ID: TXN-1774613293964-128
+Risk Level: SAFE
+Probability: 0.032
+Allowed: true
+---------------------------------------
+
+[2026-03-27T12:08:41.022Z]
+User ID: user454@upi
+Transaction ID: TXN-1774613320454-875
+Risk Level: SAFE
+Probability: 0.032
+Allowed: true
+---------------------------------------

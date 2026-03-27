@@ -41,7 +41,7 @@ export const Sidebar = () => {
                         animate={{ x: 0 }}
                         exit={{ x: -300 }}
                         transition={{ type: "spring", damping: 20 }}
-                        className="fixed left-0 top-0 h-screen w-64 glass-card border-r border-border/50 p-6 z-40 md:relative"
+                        className="fixed left-0 top-0 min-h-screen h-full w-64 glass-card border-r border-border/50 p-6 z-40 md:relative md:sticky md:top-0 md:self-start md:h-screen"
                     >
                         <div className="flex flex-col h-full">
                             {/* Logo */}
